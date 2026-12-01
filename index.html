@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Euler System</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header>
+    <h1>e<sup>iπ</sup> Euler System</h1>
+    <p>Solve maths step by step, or ask it to explain any concept.</p>
+  </header>
+
+  <main>
+    <form id="ask">
+      <input id="question" autocomplete="off"
+             placeholder="e.g. solve x^2 - 5x + 6 = 0   or   explain eigenvalues" />
+      <select id="level">
+        <option value="beginner">Beginner</option>
+        <option value="student" selected>Student</option>
+        <option value="expert">Expert</option>
+      </select>
+      <button type="submit">Solve</button>
+    </form>
+
+    <div id="examples">
+      <span>Try:</span>
+      <button>solve x^2 - 5x + 6 = 0</button>
+      <button>differentiate x^2*sin(x)</button>
+      <button>integrate x^2 from 0 to 3</button>
+      <button>limit sin(x)/x as x->0</button>
+      <button>factor x^3 - 8</button>
+      <button>explain what a derivative is</button>
+      <button>explain eigenvalues</button>
+    </div>
+
+    <section id="result"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
